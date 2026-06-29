@@ -1,0 +1,3 @@
+pass_mark=50
+obtained_mark=int(input("enter_mark.."))
+print(obtained_mark>=pass_mark)

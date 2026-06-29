@@ -1,0 +1,4 @@
+purchased_chain=140000
+gst=(3/100)*purchased_chain
+finalamount=purchased_chain+gst
+print("finalamount",finalamount)

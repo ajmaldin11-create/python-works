@@ -1,0 +1,4 @@
+shirt_coast=1400
+discount_rate=200
+final_price=shirt_coast-discount_rate
+print("lastprice",final_price)

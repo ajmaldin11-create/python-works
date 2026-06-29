@@ -1,0 +1,8 @@
+item_price=950
+quantity=5
+discount=8
+delivery_charge=47
+total_price=item_price*quantity
+discount_amount=(8/100)*total_price
+final_price=(total_price-discount_amount)+delivery_charge
+print(final_price)
